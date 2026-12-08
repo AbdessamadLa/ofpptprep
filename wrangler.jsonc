@@ -1,0 +1,8 @@
+﻿{
+  "name": "ofpptprep",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "./dist/ofppt-promo-exam/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
