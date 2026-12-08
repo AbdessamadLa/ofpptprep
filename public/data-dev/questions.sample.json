@@ -1,0 +1,56 @@
+[
+  {
+    "id": "SAMPLE-001",
+    "themeIds": ["theme-1"],
+    "difficulty": "easy",
+    "type": "knowledge",
+    "question": "[EXEMPLE DE TEST] Ceci est une question fictive utilisée uniquement pour tester l'interface. Remplacez-la par une vraie question.",
+    "options": {
+      "A": "Option A (exemple)",
+      "B": "Option B (exemple)",
+      "C": "Option C (exemple)",
+      "D": "Option D (exemple)",
+      "E": "Aucune des réponses ci-dessus n'est correcte"
+    },
+    "correctAnswer": "B",
+    "explanation": "[EXEMPLE] Ceci est une explication fictive de test. Elle ne provient d'aucun document de cours.",
+    "source": "SAMPLE - développement uniquement",
+    "status": "validated"
+  },
+  {
+    "id": "SAMPLE-002",
+    "themeIds": ["theme-2", "theme-7"],
+    "difficulty": "medium",
+    "type": "application",
+    "question": "[EXEMPLE DE TEST] Deuxième question fictive pour tester l'affichage multi-thèmes et la navigation.",
+    "options": {
+      "A": "Première proposition (exemple)",
+      "B": "Deuxième proposition (exemple)",
+      "C": "Troisième proposition (exemple)",
+      "D": "Quatrième proposition (exemple)",
+      "E": "Aucune des réponses ci-dessus n'est correcte"
+    },
+    "correctAnswer": "A",
+    "explanation": "[EXEMPLE] Explication fictive de test.",
+    "source": "SAMPLE - développement uniquement",
+    "status": "validated"
+  },
+  {
+    "id": "SAMPLE-003",
+    "themeIds": ["theme-8"],
+    "difficulty": "hard",
+    "type": "analysis",
+    "question": "[EXEMPLE DE TEST] Troisième question fictive pour tester les niveaux de difficulté et le cas où la réponse correcte est E.",
+    "options": {
+      "A": "Proposition A (exemple)",
+      "B": "Proposition B (exemple)",
+      "C": "Proposition C (exemple)",
+      "D": "Proposition D (exemple)",
+      "E": "Aucune des réponses ci-dessus n'est correcte"
+    },
+    "correctAnswer": "E",
+    "explanation": "[EXEMPLE] Dans cet exemple, aucune des propositions A à D n'est correcte, donc la bonne réponse est E.",
+    "source": "SAMPLE - développement uniquement",
+    "status": "validated"
+  }
+]
