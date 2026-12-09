@@ -20025,5 +20025,1351 @@
     "explanation": "La notion vise à ne pas imposer ses convictions tout en faisant respecter droits et sécurité. La décision pédagogique doit donc rester centrée sur cette fonction, et non sur une notion voisine.",
     "source": "Examen OFPPT 1200 QCM — Sujet 12, question 093 (Neutralité non indifférente.)",
     "status": "validated"
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V01-META-AFF",
+    "themeIds": [
+      "theme-01"
+    ],
+    "type": "affirmations",
+    "question": "À propos de la métacognition appliquée au geste professionnel, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "La métacognition comprend des connaissances métacognitives (sur soi, la tâche, les stratégies) et des expériences de régulation (planification, contrôle, ajustement)."
+      },
+      {
+        "label": "II",
+        "text": "Un apprenant qui réussit un geste en routine mobilise nécessairement une régulation métacognitive explicite et consciente."
+      },
+      {
+        "label": "III",
+        "text": "La verbalisation a posteriori du geste peut aider à transformer une expérience en savoir d'action transférable."
+      },
+      {
+        "label": "IV",
+        "text": "Demander à un stagiaire d'anticiper les risques d'erreur avant l'exécution relève d'une stratégie métacognitive de planification."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, III et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et II seulement"
+      },
+      {
+        "id": "C",
+        "text": "II, III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, III et IV sont exactes. II est fausse car une réussite routinière peut être largement automatisée sans régulation métacognitive explicite.",
+      "B": "Incorrect. II est erronée et cette option omet III et IV qui sont justes.",
+      "C": "Incorrect. Elle inclut II, qui confond automatisation et régulation métacognitive consciente.",
+      "D": "Incorrect. L'affirmation II rend l'ensemble faux."
+    },
+    "explanation": "Selon Flavell, la métacognition articule connaissances sur ses propres cognitions et régulation des activités cognitives. L'automatisation peut produire une performance efficace sans explicitation ; l'enjeu pédagogique est de rendre les stratégies mobilisables et transférables.",
+    "trap": "Confondre performance automatisée et métacognition explicite.",
+    "source": "Thème 1 — Flavell ; métacognition et geste professionnel."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V01-META-MULTI",
+    "themeIds": [
+      "theme-01"
+    ],
+    "type": "multiple",
+    "question": "Un formateur veut développer la régulation métacognitive pendant une activité de dépannage électrique. Quelles consignes sont pertinentes ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Avant de commencer, demande-lui quels contrôles il prévoit et sur quels indices il s'appuiera."
+      },
+      {
+        "id": "B",
+        "text": "Pendant l'activité, invite-le à signaler le moment où il doute et ce qu'il fait de ce doute."
+      },
+      {
+        "id": "C",
+        "text": "Interdis toute pause de réflexion pour ne pas casser le rythme de production."
+      },
+      {
+        "id": "D",
+        "text": "Après l'activité, fais-lui comparer la procédure prévue, la procédure réelle et les raisons des écarts."
+      },
+      {
+        "id": "E",
+        "text": "Corrige chaque micro-erreur à sa place sans lui laisser formuler d'hypothèse."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Il s'agit d'une planification métacognitive : anticiper la démarche et les critères de contrôle.",
+      "B": "Correct. La surveillance en cours d'action (monitoring) est centrale dans la régulation.",
+      "C": "Incorrect. Empêcher la réflexion bloque la prise de conscience et la régulation.",
+      "D": "Correct. Le retour réflexif permet l'évaluation de la stratégie et l'ajustement.",
+      "E": "Incorrect. La substitution permanente empêche l'apprenant de réguler sa propre action."
+    },
+    "explanation": "La régulation métacognitive se travaille avant (planifier), pendant (surveiller) et après (évaluer/ajuster). Le formateur étaye sans confisquer l'activité cognitive de l'apprenant.",
+    "trap": "Croire qu'aider signifie faire à la place ; un étayage excessif réduit l'apprentissage autorégulé.",
+    "source": "Thème 1 — régulation métacognitive en situation professionnelle."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V01-META-TF",
+    "themeIds": [
+      "theme-01"
+    ],
+    "type": "truefalse",
+    "question": "Affirmation : En formation professionnelle, la métacognition ne concerne que les savoirs théoriques et n'a pas d'utilité pour l'apprentissage d'un geste technique.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vrai"
+      },
+      {
+        "id": "B",
+        "text": "Faux"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. Le geste professionnel mobilise des décisions, anticipations, contrôles et ajustements qui relèvent aussi de la métacognition.",
+      "B": "Correct. La métacognition s'applique au geste technique : planifier, surveiller l'exécution, détecter une erreur et ajuster sont des composantes clés de l'expertise."
+    },
+    "explanation": "Le geste professionnel n'est pas seulement moteur ; il inclut une activité cognitive de contrôle. La métacognition améliore la qualité, la sécurité et le transfert.",
+    "trap": "Réduire le geste professionnel à une simple exécution motrice.",
+    "source": "Thème 1 — métacognition et geste professionnel."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V01-META-SINGLE",
+    "themeIds": [
+      "theme-01"
+    ],
+    "type": "single",
+    "question": "Un apprenant sait réaliser un réglage, mais échoue dès que le matériel change de marque. Quelle lecture métacognitive est la plus pertinente ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Il manque de connaissances conditionnelles : il ne sait pas quand et pourquoi mobiliser la procédure."
+      },
+      {
+        "id": "B",
+        "text": "Il possède forcément une excellente capacité de transfert puisqu'il sait faire le geste."
+      },
+      {
+        "id": "C",
+        "text": "Le problème est uniquement motivationnel, sans lien avec la régulation cognitive."
+      },
+      {
+        "id": "D",
+        "text": "Il faut supprimer toute verbalisation pour favoriser l'automatisme."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Les connaissances conditionnelles permettent d'identifier les contextes d'application d'une stratégie ; leur faiblesse limite le transfert.",
+      "B": "Incorrect. Réussir dans un contexte connu ne garantit pas le transfert vers un contexte différent.",
+      "C": "Incorrect. La difficulté observée renvoie surtout à la mobilisation/adaptation de la stratégie, pas uniquement à la motivation.",
+      "D": "Incorrect. La verbalisation ciblée peut justement aider à expliciter les conditions d'usage de la procédure."
+    },
+    "explanation": "Distinguer connaissances déclaratives, procédurales et conditionnelles éclaire les difficultés de transfert. Le travail métacognitif aide à identifier les conditions pertinentes d'application.",
+    "trap": "Assimiler maîtrise procédurale locale et compétence transférable.",
+    "source": "Thème 1 — connaissances métacognitives et transfert."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V02-ANDRA-AFF",
+    "themeIds": [
+      "theme-02"
+    ],
+    "type": "affirmations",
+    "question": "Concernant l'apprentissage des adultes en formation professionnelle, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "L'adulte apprend mieux lorsqu'il perçoit le sens et l'utilité immédiate de l'apprentissage."
+      },
+      {
+        "label": "II",
+        "text": "L'expérience antérieure des adultes est toujours un obstacle qu'il faut neutraliser avant d'enseigner."
+      },
+      {
+        "label": "III",
+        "text": "La résistance à une formation peut provenir d'une menace perçue pour l'identité professionnelle."
+      },
+      {
+        "label": "IV",
+        "text": "La posture du formateur peut évoluer entre accompagnement, guidage et instruction selon la situation."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, III et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et II seulement"
+      },
+      {
+        "id": "C",
+        "text": "II et III seulement"
+      },
+      {
+        "id": "D",
+        "text": "I, II et IV seulement"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, III et IV sont exactes. II est fausse : l'expérience est une ressource, même si elle peut parfois générer des représentations à faire évoluer.",
+      "B": "Incorrect. II est fausse et III/IV sont omises.",
+      "C": "Incorrect. II est fausse et I/IV manquent.",
+      "D": "Incorrect. Elle inclut II, incompatible avec l'andragogie."
+    },
+    "explanation": "L'andragogie (Knowles) valorise l'expérience, le sens, l'autonomie et l'orientation vers les problèmes. Chez l'adulte, les enjeux identitaires et professionnels influencent l'engagement.",
+    "trap": "Traiter l'expérience adulte uniquement comme un biais négatif.",
+    "source": "Thème 2 — Knowles ; posture andragogique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V02-ANDRA-MULTI",
+    "themeIds": [
+      "theme-02"
+    ],
+    "type": "multiple",
+    "question": "Face à un groupe d'adultes expérimentés mais réticents à une nouvelle méthode, quelles actions sont adaptées ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Faire expliciter leurs pratiques actuelles et les raisons de leur efficacité."
+      },
+      {
+        "id": "B",
+        "text": "Relier la nouvelle méthode à un problème concret rencontré sur le terrain."
+      },
+      {
+        "id": "C",
+        "text": "Disqualifier leur expérience pour imposer rapidement la méthode."
+      },
+      {
+        "id": "D",
+        "text": "Négocier des objectifs d'apprentissage compréhensibles et utiles."
+      },
+      {
+        "id": "E",
+        "text": "Ignorer les résistances car un adulte doit obéir à la consigne de formation."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Partir des pratiques existantes crée une base de dialogue et de transformation.",
+      "B": "Correct. Le lien avec un problème réel soutient la motivation d'apprentissage.",
+      "C": "Incorrect. La disqualification provoque résistance et fermeture.",
+      "D": "Correct. Clarifier les objectifs renforce l'engagement volontaire.",
+      "E": "Incorrect. Ignorer les résistances empêche de traiter les freins réels."
+    },
+    "explanation": "La formation des adultes suppose reconnaissance, sens, utilité et participation. Les résistances sont des signaux à analyser, pas seulement des obstacles à écraser.",
+    "trap": "Confondre autorité pédagogique et autoritarisme.",
+    "source": "Thème 2 — motivation et freins chez l'adulte."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V02-ANDRA-SINGLE",
+    "themeIds": [
+      "theme-02"
+    ],
+    "type": "single",
+    "question": "Dans une séance pour salariés, le formateur se limite à lire des diapositives théoriques sans lien avec les situations de travail. Quel principe andragogique est le plus directement négligé ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "L'orientation de l'apprentissage vers des problèmes concrets et utiles."
+      },
+      {
+        "id": "B",
+        "text": "La nécessité d'éliminer toute interaction entre apprenants."
+      },
+      {
+        "id": "C",
+        "text": "L'obligation d'éviter les objectifs pour préserver la liberté totale."
+      },
+      {
+        "id": "D",
+        "text": "Le refus de toute évaluation en formation."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Les adultes s'engagent davantage quand l'apprentissage répond à des problèmes professionnels réels.",
+      "B": "Incorrect. L'interaction peut être utile ; ce n'est pas un principe à supprimer.",
+      "C": "Incorrect. Les objectifs clairs soutiennent au contraire l'apprentissage adulte.",
+      "D": "Incorrect. L'évaluation n'est pas exclue par l'andragogie."
+    },
+    "explanation": "Knowles souligne l'importance du sens, de l'utilité immédiate et de l'orientation vers la résolution de problèmes. Un cours magistral décontextualisé affaiblit ces leviers.",
+    "trap": "Penser qu'un contenu expert suffit à produire l'apprentissage adulte.",
+    "source": "Thème 2 — principes andragogiques."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V03-APC-MULTI",
+    "themeIds": [
+      "theme-03"
+    ],
+    "type": "multiple",
+    "question": "Pour évaluer une compétence en APC, quelles pratiques sont cohérentes ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proposer une situation complexe et authentique nécessitant la mobilisation de plusieurs ressources."
+      },
+      {
+        "id": "B",
+        "text": "Utiliser des critères et indicateurs partagés avant l'épreuve."
+      },
+      {
+        "id": "C",
+        "text": "Se limiter à un QCM de définitions pour conclure sur la compétence globale."
+      },
+      {
+        "id": "D",
+        "text": "Vérifier la pertinence de la démarche, pas seulement le résultat final."
+      },
+      {
+        "id": "E",
+        "text": "Considérer qu'une seule ressource maîtrisée suffit à attester la compétence."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. La compétence se manifeste dans l'action face à une situation.",
+      "B": "Correct. Les critères rendent l'évaluation transparente et fiable.",
+      "C": "Incorrect. Un QCM peut vérifier des ressources, pas la mobilisation intégrée en situation.",
+      "D": "Correct. La démarche et le résultat peuvent être évalués selon la compétence.",
+      "E": "Incorrect. La compétence suppose une combinaison pertinente de ressources."
+    },
+    "explanation": "L'évaluation en APC est critériée et contextualisée. Elle observe la mobilisation intégrée des ressources dans une situation significative.",
+    "trap": "Confondre évaluation de ressources et évaluation de compétence.",
+    "source": "Thème 3 — APC, évaluation critériée."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V03-APC-TF",
+    "themeIds": [
+      "theme-03"
+    ],
+    "type": "truefalse",
+    "question": "Affirmation : L'alignement constructif de Biggs implique que les activités d'enseignement puissent être déconnectées des critères d'évaluation si les objectifs sont bien rédigés.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vrai"
+      },
+      {
+        "id": "B",
+        "text": "Faux"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. C'est l'inverse de l'alignement constructif : objectifs, activités et évaluation doivent être cohérents.",
+      "B": "Correct. Biggs insiste sur la cohérence entre résultats d'apprentissage visés, activités qui les font travailler et tâches d'évaluation qui les mesurent."
+    },
+    "explanation": "Un défaut d'alignement crée des messages contradictoires : les apprenants travaillent alors pour l'évaluation perçue, non pour la compétence visée.",
+    "trap": "Croire qu'une bonne formulation d'objectif suffit sans alignement des activités et de l'évaluation.",
+    "source": "Thème 3 — Biggs, alignement constructif."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V03-APC-SINGLE",
+    "themeIds": [
+      "theme-03"
+    ],
+    "type": "single",
+    "question": "Lequel des couples suivants respecte le mieux la logique de l'APC ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Objectif : connaître la définition de sécurité. Évaluation : reproduction de la définition."
+      },
+      {
+        "id": "B",
+        "text": "Compétence : diagnostiquer une panne simple. Évaluation : face à une panne simulée, l'apprenant identifie la cause en justifiant ses contrôles."
+      },
+      {
+        "id": "C",
+        "text": "Compétence : communiquer professionnellement. Évaluation : QCM sur le vocabulaire de la communication."
+      },
+      {
+        "id": "D",
+        "text": "Objectif : comprendre l'hygiène. Évaluation : présence en cours."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. C'est une logique centrée sur une ressource déclarative, pas sur une compétence mobilisée en situation.",
+      "B": "Correct. La situation d'évaluation exige la mobilisation de connaissances, procédures et raisonnement en contexte.",
+      "C": "Incorrect. Le QCM ne permet pas d'observer la compétence de communication en action.",
+      "D": "Incorrect. La présence n'évalue ni compréhension ni compétence."
+    },
+    "explanation": "En APC, la tâche d'évaluation doit rendre observable la compétence visée. Le choix de la situation et des critères est déterminant.",
+    "trap": "Choisir une évaluation facile à corriger mais non alignée avec la compétence.",
+    "source": "Thème 3 — alignement pédagogique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V04-CHARGE-AFF",
+    "themeIds": [
+      "theme-04"
+    ],
+    "type": "affirmations",
+    "question": "À propos de la théorie de la charge cognitive en atelier, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "La charge intrinsèque dépend de la complexité du contenu et des connaissances préalables de l'apprenant."
+      },
+      {
+        "label": "II",
+        "text": "La charge extrinsèque peut être augmentée par une consigne mal conçue ou un support surchargé."
+      },
+      {
+        "label": "III",
+        "text": "La charge utile (germane) doit être éliminée car tout effort mental nuit à l'apprentissage."
+      },
+      {
+        "label": "IV",
+        "text": "Segmenter une tâche complexe et guider l'attention peut réduire la surcharge de la mémoire de travail."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "II, III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont exactes. III est fausse : la charge utile soutient la construction des schémas.",
+      "B": "Incorrect. III est fausse et omet II et IV.",
+      "C": "Incorrect. Elle inclut III, qui contredit la théorie.",
+      "D": "Incorrect. L'affirmation III est erronée."
+    },
+    "explanation": "Sweller distingue charge intrinsèque, extrinsèque et utile. Le formateur ne peut pas supprimer la complexité réelle, mais peut réduire la charge extrinsèque et favoriser la charge utile.",
+    "trap": "Confondre effort mental productif et surcharge inutile.",
+    "source": "Thème 4 — Sweller, charge cognitive."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V04-CHARGE-MULTI",
+    "themeIds": [
+      "theme-04"
+    ],
+    "type": "multiple",
+    "question": "Pour réduire la surcharge cognitive lors d'une démonstration gestuelle, quelles actions sont pertinentes ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Décomposer le geste en étapes et les présenter progressivement."
+      },
+      {
+        "id": "B",
+        "text": "Donner toutes les explications, variantes et exceptions dès la première minute."
+      },
+      {
+        "id": "C",
+        "text": "Utiliser un support visuel sobre et verbaliser au moment pertinent."
+      },
+      {
+        "id": "D",
+        "text": "Faire répéter une étape avant d'ajouter la suivante."
+      },
+      {
+        "id": "E",
+        "text": "Multiplier les sources d'information non coordonnées en même temps."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Le séquençage réduit la charge sur la mémoire de travail.",
+      "B": "Incorrect. Cela augmente la charge extrinsèque et noie l'essentiel.",
+      "C": "Correct. La coordination texte/parole/image au bon moment limite la surcharge.",
+      "D": "Correct. La répétition guidée consolide avant complexification.",
+      "E": "Incorrect. Les sources non intégrées créent un effet de partage d'attention."
+    },
+    "explanation": "En contexte technique, la mémoire de travail est vite saturée. Segmenter, guider, intégrer les supports et faire pratiquer par étapes améliore l'apprentissage.",
+    "trap": "Croire que plus d'informations simultanées accélère l'apprentissage.",
+    "source": "Thème 4 — Sweller/Mayer."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V04-CHARGE-TF",
+    "themeIds": [
+      "theme-04"
+    ],
+    "type": "truefalse",
+    "question": "Affirmation : Fournir un exemple travaillé (worked example) peut réduire la charge cognitive des novices au début d'un apprentissage.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vrai"
+      },
+      {
+        "id": "B",
+        "text": "Faux"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Chez les novices, l'exemple travaillé limite la recherche improductive et aide à construire un schéma.",
+      "B": "Incorrect. L'effet d'exemple travaillé est documenté, surtout pour les débutants ; il peut diminuer quand l'expertise augmente (effet d'inversion d'expertise)."
+    },
+    "explanation": "L'exemple travaillé montre la solution et les étapes, ce qui réduit la charge inutile pour les novices. Il doit être progressivement retiré (fading) pour développer l'autonomie.",
+    "trap": "Utiliser les exemples travaillés de la même manière pour novices et experts.",
+    "source": "Thème 4 — effet de l'exemple travaillé (Sweller)."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V05-QUEST-AFF",
+    "themeIds": [
+      "theme-05"
+    ],
+    "type": "affirmations",
+    "question": "Sur le questionnement en analyse de pratique professionnelle, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "Une question ouverte favorise l'explicitation du raisonnement plus qu'une question fermée."
+      },
+      {
+        "label": "II",
+        "text": "Le questionnement socratique vise à faire émerger les raisonnements, contradictions et justifications par des questions progressives."
+      },
+      {
+        "label": "III",
+        "text": "Les questions « pourquoi » posées brutalement en début d'entretien sont toujours la meilleure entrée pour analyser une pratique."
+      },
+      {
+        "label": "IV",
+        "text": "Reformuler les propos de l'apprenant permet de vérifier la compréhension et de faire préciser l'activité réelle."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "II et III seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont pertinentes. III est trop absolue : un « pourquoi » précoce peut être vécu comme accusatoire ; mieux vaut souvent partir des faits.",
+      "B": "Incorrect. III est discutable et II/IV sont omises.",
+      "C": "Incorrect. III est problématique et I/IV manquent.",
+      "D": "Incorrect. III rend l'ensemble faux."
+    },
+    "explanation": "L'analyse de pratique repose sur un questionnement progressif : faits, contexte, intention, alternatives, apprentissages. La formulation influence la qualité de l'explicitation et le climat de confiance.",
+    "trap": "Croire qu'une question plus directe est toujours plus efficace ; la posture et la progression comptent.",
+    "source": "Thème 5 — questionnement socratique et analyse de pratique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V05-QUEST-MULTI",
+    "themeIds": [
+      "theme-05"
+    ],
+    "type": "multiple",
+    "question": "Quelles pratiques relèvent d'un questionnement efficace pour analyser une pratique professionnelle ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partir de faits observables avant d'interpréter."
+      },
+      {
+        "id": "B",
+        "text": "Poser plusieurs questions en même temps pour gagner du temps."
+      },
+      {
+        "id": "C",
+        "text": "Utiliser des relances de clarification (« Qu'entendez-vous par...? »)."
+      },
+      {
+        "id": "D",
+        "text": "Laisser un temps de silence après une question complexe."
+      },
+      {
+        "id": "E",
+        "text": "Orienter les réponses pour confirmer l'hypothèse du formateur."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Les faits constituent une base commune non accusatoire.",
+      "B": "Incorrect. Les questions multiples embrouillent et réduisent la précision des réponses.",
+      "C": "Correct. La clarification précise le sens et évite les malentendus.",
+      "D": "Correct. Le silence laisse le temps de la réflexion et de la verbalisation.",
+      "E": "Incorrect. Les questions suggestives biaisent l'analyse."
+    },
+    "explanation": "Un questionnement professionnel est clair, progressif et ouvert. Il vise la compréhension de l'activité réelle, pas la validation des attentes du formateur.",
+    "trap": "Confondre questionnement et suggestion de la bonne réponse.",
+    "source": "Thème 5 — techniques de questionnement."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V06-TRANSFERT-AFF",
+    "themeIds": [
+      "theme-06"
+    ],
+    "type": "affirmations",
+    "question": "Concernant le transfert des apprentissages, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "Le transfert proche concerne l'application dans des situations très similaires à celles de l'apprentissage."
+      },
+      {
+        "label": "II",
+        "text": "Le transfert lointain est facilité lorsque l'apprenant a abstrait les principes sous-jacents."
+      },
+      {
+        "label": "III",
+        "text": "La réussite à un exercice d'entraînement garantit automatiquement le transfert en poste de travail."
+      },
+      {
+        "label": "IV",
+        "text": "Le contexte organisationnel (tuteur, temps, matériel, attentes) peut faciliter ou freiner le transfert."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont justes. III est fausse : le transfert n'est pas automatique.",
+      "B": "Incorrect. III est fausse.",
+      "C": "Incorrect. III est fausse et I/II manquent.",
+      "D": "Incorrect. III invalide l'ensemble."
+    },
+    "explanation": "Le transfert dépend de l'apprenant, de la situation d'apprentissage et du contexte de travail. Il doit être préparé pédagogiquement et soutenu organisationnellement.",
+    "trap": "Assimiler performance en formation et transfert en situation réelle.",
+    "source": "Thème 6 — transfert proche/lointain."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V06-TRANSFERT-TF",
+    "themeIds": [
+      "theme-06"
+    ],
+    "type": "truefalse",
+    "question": "Affirmation : Varier les contextes d'exercice pendant la formation peut améliorer le transfert des apprentissages.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vrai"
+      },
+      {
+        "id": "B",
+        "text": "Faux"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. La variation de contextes aide à distinguer les principes invariants des éléments de surface et favorise l'adaptation.",
+      "B": "Incorrect. Une pratique trop unique peut enfermer l'apprentissage dans un contexte."
+    },
+    "explanation": "La variabilité contrôlée des situations permet de construire des repères mobilisables dans des contextes différents, condition du transfert.",
+    "trap": "Croire que répéter toujours le même exercice suffit à préparer toutes les situations de travail.",
+    "source": "Thème 6 — variabilité et transfert."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V07-DIFFER-AFF",
+    "themeIds": [
+      "theme-07"
+    ],
+    "type": "affirmations",
+    "question": "Sur la différenciation pédagogique en contexte hétérogène, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "Différencier peut porter sur les contenus, les processus, les productions ou les environnements d'apprentissage."
+      },
+      {
+        "label": "II",
+        "text": "La différenciation implique de maintenir des objectifs communs tout en adaptant les voies d'accès."
+      },
+      {
+        "label": "III",
+        "text": "Différencier revient à créer des groupes définitifs et figés selon le niveau des apprenants."
+      },
+      {
+        "label": "IV",
+        "text": "L'évaluation diagnostique aide à identifier les besoins pour ajuster la différenciation."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "II et III seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont exactes. III est fausse : les groupements doivent être souples et évolutifs.",
+      "B": "Incorrect. III est fausse.",
+      "C": "Incorrect. III est fausse et omet I et IV.",
+      "D": "Incorrect. III invalide l'ensemble."
+    },
+    "explanation": "La différenciation est une réponse pédagogique à l'hétérogénéité. Elle s'appuie sur un diagnostic et des ajustements, sans fixer les apprenants dans des catégories.",
+    "trap": "Confondre différenciation et constitution de filières figées.",
+    "source": "Thème 7 — différenciation pédagogique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V07-DIFFER-MULTI",
+    "themeIds": [
+      "theme-07"
+    ],
+    "type": "multiple",
+    "question": "Dans un groupe hétérogène en atelier, quelles stratégies relèvent d'une différenciation pertinente ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proposer un objectif commun avec des niveaux d'étayage différents."
+      },
+      {
+        "id": "B",
+        "text": "Donner des supports alternatifs (schéma, démonstration, fiche pas à pas) selon les besoins."
+      },
+      {
+        "id": "C",
+        "text": "Baisser systématiquement l'exigence pour les apprenants en difficulté."
+      },
+      {
+        "id": "D",
+        "text": "Mettre en place des groupes de besoin temporaires."
+      },
+      {
+        "id": "E",
+        "text": "Utiliser la même modalité unique en ignorant les écarts observés."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. L'étayage peut varier sans changer l'objectif cible.",
+      "B": "Correct. La variété des supports répond à des profils différents.",
+      "C": "Incorrect. Adapter n'est pas renoncer à l'exigence de compétence.",
+      "D": "Correct. Les groupes de besoin sont un levier souple de différenciation.",
+      "E": "Incorrect. Cela nie l'hétérogénéité."
+    },
+    "explanation": "Différencier consiste à rendre l'apprentissage accessible par des voies adaptées, tout en gardant un cap commun.",
+    "trap": "Confondre adaptation pédagogique et abaissement des attentes.",
+    "source": "Thème 7 — hétérogénéité des parcours."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V08-LUDO-AFF",
+    "themeIds": [
+      "theme-08"
+    ],
+    "type": "affirmations",
+    "question": "Sur la ludopédagogie en formation professionnelle, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "Un dispositif ludopédagogique doit être aligné avec un objectif de compétence explicite."
+      },
+      {
+        "label": "II",
+        "text": "Le débriefing est essentiel pour transformer l'expérience de jeu en apprentissage."
+      },
+      {
+        "label": "III",
+        "text": "Tout jeu est automatiquement pertinent, quel que soit le public et l'objectif."
+      },
+      {
+        "label": "IV",
+        "text": "La ludopédagogie peut être utilisée pour des compétences techniques ou comportementales si les règles et le cadre sont clairs."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont justes. III est fausse : la pertinence dépend de l'alignement pédagogique.",
+      "B": "Incorrect. III est fausse.",
+      "C": "Incorrect. III est fausse et omet I et II.",
+      "D": "Incorrect. III invalide l'ensemble."
+    },
+    "explanation": "Le jeu en formation est un moyen pédagogique, pas une fin. Son efficacité dépend de l'objectif, du cadre, du feedback et du débriefing.",
+    "trap": "Prendre l'animation pour un apprentissage.",
+    "source": "Thème 8 — ludopédagogie."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V08-LUDO-SINGLE",
+    "themeIds": [
+      "theme-08"
+    ],
+    "type": "single",
+    "question": "Quel critère permet le mieux de juger la pertinence d'un serious game en formation ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Son niveau de divertissement uniquement."
+      },
+      {
+        "id": "B",
+        "text": "L'alignement entre mécanique de jeu, objectif pédagogique et évaluation des acquis."
+      },
+      {
+        "id": "C",
+        "text": "Le nombre d'effets visuels et de badges."
+      },
+      {
+        "id": "D",
+        "text": "Le fait qu'il remplace totalement toute pratique réelle."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. Le plaisir peut motiver, mais ne suffit pas à garantir l'apprentissage visé.",
+      "B": "Correct. La pertinence dépend de l'alignement pédagogique et de la possibilité d'évaluer les acquis.",
+      "C": "Incorrect. Les éléments de gamification ne valent que s'ils servent l'objectif.",
+      "D": "Incorrect. Un jeu peut préparer ou compléter, mais ne remplace pas toujours la pratique réelle."
+    },
+    "explanation": "Un serious game pertinent est un dispositif scénarisé : objectif, règles, feedback, débriefing et transfert vers la situation professionnelle.",
+    "trap": "Confondre gamification de surface et conception ludopédagogique rigoureuse.",
+    "source": "Thème 8 — serious game et alignement."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V09-INCL-TF",
+    "themeIds": [
+      "theme-09"
+    ],
+    "type": "truefalse",
+    "question": "Affirmation : L'accessibilité en formation ne concerne que l'accès physique aux bâtiments.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vrai"
+      },
+      {
+        "id": "B",
+        "text": "Faux"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. L'accessibilité inclut aussi les dimensions pédagogique, numérique, communicationnelle et organisationnelle.",
+      "B": "Correct. Un apprenant peut accéder au bâtiment mais rester exclu par des supports, consignes ou évaluations inadaptés."
+    },
+    "explanation": "L'inclusion repose sur une approche globale des barrières. L'accessibilité pédagogique (supports, rythmes, consignes, évaluations) est centrale en formation professionnelle.",
+    "trap": "Réduire l'inclusion à la rampe d'accès.",
+    "source": "Thème 9 — accessibilité globale."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V09-INCL-MULTI",
+    "themeIds": [
+      "theme-09"
+    ],
+    "type": "multiple",
+    "question": "Quelles mesures relèvent d'une accessibilité pédagogique effective ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fournir des consignes orales et écrites claires."
+      },
+      {
+        "id": "B",
+        "text": "Adapter les supports (police lisible, contrastes, formats alternatifs) selon les besoins."
+      },
+      {
+        "id": "C",
+        "text": "Refuser tout aménagement pour préserver une égalité formelle."
+      },
+      {
+        "id": "D",
+        "text": "Prévoir des modalités d'évaluation équivalentes en exigence mais adaptées en forme lorsque nécessaire."
+      },
+      {
+        "id": "E",
+        "text": "Se baser sur des stéréotypes plutôt que sur les besoins exprimés et observés."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. La double modalité réduit les barrières de compréhension.",
+      "B": "Correct. L'adaptation des supports favorise l'accès au contenu.",
+      "C": "Incorrect. L'égalité formelle peut produire une iniquité.",
+      "D": "Correct. L'aménagement raisonnable porte sur la forme, pas nécessairement sur le niveau d'exigence.",
+      "E": "Incorrect. Les stéréotypes nuisent à l'inclusion."
+    },
+    "explanation": "L'accessibilité pédagogique vise à rendre les apprentissages possibles sans dénaturer la compétence attendue.",
+    "trap": "Confondre aménagement et favoritisme.",
+    "source": "Thème 9 — aménagements raisonnables."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V10-REFLEX-AFF",
+    "themeIds": [
+      "theme-10"
+    ],
+    "type": "affirmations",
+    "question": "À propos de la posture réflexive du formateur, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "La réflexion sur l'action intervient après coup pour analyser ce qui s'est passé."
+      },
+      {
+        "label": "II",
+        "text": "La réflexion dans l'action désigne la capacité d'ajuster sa pratique en cours de situation."
+      },
+      {
+        "label": "III",
+        "text": "La posture réflexive consiste à justifier systématiquement ses choix sans jamais les remettre en question."
+      },
+      {
+        "label": "IV",
+        "text": "Les traces (journal, grille, vidéo, feedback) peuvent outiller la pratique réflexive."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "II et III seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont conformes aux travaux sur la pratique réflexive. III est contraire à l'esprit réflexif.",
+      "B": "Incorrect. III est fausse.",
+      "C": "Incorrect. III est fausse.",
+      "D": "Incorrect. III invalide l'ensemble."
+    },
+    "explanation": "Schön distingue notamment réflexion dans l'action et sur l'action. La réflexivité professionnelle implique remise en question, analyse et ajustement.",
+    "trap": "Confondre réflexivité et justification défensive.",
+    "source": "Thème 10 — Schön, pratique réflexive."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V10-REFLEX-SINGLE",
+    "themeIds": [
+      "theme-10"
+    ],
+    "type": "single",
+    "question": "Quel outil est le plus adapté pour structurer une posture réflexive après une séance ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Un journal de pratique décrivant faits, décisions, effets et pistes d'ajustement."
+      },
+      {
+        "id": "B",
+        "text": "Un classement des stagiaires sans commentaire."
+      },
+      {
+        "id": "C",
+        "text": "La suppression de tout feedback des apprenants."
+      },
+      {
+        "id": "D",
+        "text": "La répétition identique de la séance sans analyse."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Le journal de pratique objectivise l'expérience et soutient l'amélioration continue.",
+      "B": "Incorrect. Cela n'analyse pas la pratique du formateur.",
+      "C": "Incorrect. Le feedback est une ressource utile pour la réflexivité.",
+      "D": "Incorrect. Sans analyse, il n'y a pas de régulation professionnelle."
+    },
+    "explanation": "La pratique réflexive s'appuie sur des traces et des questions structurées : qu'avais-je prévu ? qu'est-il arrivé ? pourquoi ? que changer ?",
+    "trap": "Réduire la réflexivité à une impression générale.",
+    "source": "Thème 10 — outils de réflexivité."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V11-SCENAR-AFF",
+    "themeIds": [
+      "theme-11"
+    ],
+    "type": "affirmations",
+    "question": "À propos de la scénarisation pédagogique articulant théorie et pratique, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "Le scénario pédagogique précise une progression d'activités au service d'un objectif."
+      },
+      {
+        "label": "II",
+        "text": "L'alternance théorie-pratique est pertinente lorsqu'elle répond à un besoin de l'action."
+      },
+      {
+        "label": "III",
+        "text": "Le plan de séance et le scénario pédagogique sont strictement identiques."
+      },
+      {
+        "label": "IV",
+        "text": "La synthèse et le feedback permettent de consolider les apprentissages après la mise en activité."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et III seulement"
+      },
+      {
+        "id": "C",
+        "text": "III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, II et IV sont exactes. III est fausse : le scénario inclut la logique d'activités, d'interactions et de médiation, au-delà du simple plan de contenus.",
+      "B": "Incorrect. III est fausse.",
+      "C": "Incorrect. III est fausse.",
+      "D": "Incorrect. III invalide l'ensemble."
+    },
+    "explanation": "La scénarisation organise l'expérience d'apprentissage. Elle relie objectifs, activités, ressources, interactions, évaluations et régulations.",
+    "trap": "Confondre programme de contenus et scénario d'apprentissage.",
+    "source": "Thème 11 — scénarisation pédagogique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V11-SCENAR-SINGLE",
+    "themeIds": [
+      "theme-11"
+    ],
+    "type": "single",
+    "question": "Dans une séance sur un geste technique, quel déroulé est le plus cohérent ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Démonstration sans objectif, pratique libre, aucune synthèse."
+      },
+      {
+        "id": "B",
+        "text": "Objectif explicite, rappel des prérequis, démonstration guidée, mise en pratique, feedback, synthèse et évaluation."
+      },
+      {
+        "id": "C",
+        "text": "Évaluation finale d'abord, puis théorie sans lien, puis fin de séance."
+      },
+      {
+        "id": "D",
+        "text": "Lecture intégrale du module sans mise en activité."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. L'absence d'objectif, de guidage et de synthèse fragilise l'apprentissage.",
+      "B": "Correct. Ce déroulé articule intention, activation, pratique, régulation et institutionnalisation.",
+      "C": "Incorrect. L'ordre est incohérent et ne soutient pas la progression.",
+      "D": "Incorrect. La seule lecture ne permet pas d'articuler théorie et pratique."
+    },
+    "explanation": "Une scénarisation efficace rend visible la progression vers la compétence : mise en situation, pratique guidée, feedback, consolidation.",
+    "trap": "Croire que la logique administrative du module suffit à constituer un scénario pédagogique.",
+    "source": "Thème 11 — articulation théorie/pratique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V12-ETHIQUE-AFF",
+    "themeIds": [
+      "theme-12"
+    ],
+    "type": "affirmations",
+    "question": "Sur la neutralité et la posture éthique du formateur, examinez les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "La neutralité axiologique de Weber invite à distinguer le jugement de fait et le jugement de valeur."
+      },
+      {
+        "label": "II",
+        "text": "La neutralité du formateur signifie qu'il ne doit jamais rappeler les règles de droit ou de sécurité."
+      },
+      {
+        "label": "III",
+        "text": "Une posture éthique suppose de prendre en compte les conséquences des décisions sur les personnes."
+      },
+      {
+        "label": "IV",
+        "text": "Face à une situation sensible, la délibération éthique aide à analyser les tensions de valeurs avant d'agir."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, III et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et II seulement"
+      },
+      {
+        "id": "C",
+        "text": "II, III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, III et IV sont exactes. II est fausse : rappeler les règles fait partie de la responsabilité professionnelle.",
+      "B": "Incorrect. II est fausse.",
+      "C": "Incorrect. II est fausse.",
+      "D": "Incorrect. II invalide l'ensemble."
+    },
+    "explanation": "La neutralité n'est ni indifférence ni relativisme. Le formateur distingue faits/opinions/valeurs, s'appuie sur les cadres de référence et assume une responsabilité éthique.",
+    "trap": "Confondre neutralité et abstention face à une règle ou un risque.",
+    "source": "Thème 12 — Weber, Ricœur, délibération éthique."
+  },
+  {
+    "difficulty": "expert",
+    "status": "validated",
+    "id": "V12-ETHIQUE-MULTI",
+    "themeIds": [
+      "theme-12"
+    ],
+    "type": "multiple",
+    "question": "Un stagiaire rapporte une pratique discriminatoire observée en stage. Quelles réactions sont éthiquement et pédagogiquement appropriées ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Écouter les faits et clarifier ce qui relève de l'observation, de l'interprétation et du ressenti."
+      },
+      {
+        "id": "B",
+        "text": "Rappeler les principes et règles applicables sans exposer le stagiaire à un risque inutile."
+      },
+      {
+        "id": "C",
+        "text": "Tourner la situation en dérision pour détendre le groupe."
+      },
+      {
+        "id": "D",
+        "text": "Orienter vers les acteurs compétents selon le cadre en vigueur."
+      },
+      {
+        "id": "E",
+        "text": "Imposer au stagiaire une prise de position publique contre son entreprise en classe."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. Clarifier les faits évite les amalgames et permet une analyse responsable.",
+      "B": "Correct. Le formateur pose un cadre de référence protecteur.",
+      "C": "Incorrect. La dérision banalise une situation potentiellement grave.",
+      "D": "Correct. L'orientation vers les acteurs compétents respecte les rôles et la protection des personnes.",
+      "E": "Incorrect. Cela expose inutilement le stagiaire et confond éducation éthique et instrumentalisation."
+    },
+    "explanation": "La posture éthique combine écoute, cadre de référence, protection, discernement et orientation vers les procédures/acteurs compétents.",
+    "trap": "Confondre neutralité avec passivité ou avec militantisation.",
+    "source": "Thème 12 — posture éthique en situation sensible."
   }
 ]
