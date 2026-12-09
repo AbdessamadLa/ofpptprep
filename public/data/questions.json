@@ -1,0 +1,529 @@
+[
+  {
+    "id": "Q01-META",
+    "themeIds": [
+      "theme-01"
+    ],
+    "difficulty": "expert",
+    "type": "single",
+    "question": "En atelier de formation professionnelle, un stagiaire réalise correctement un geste technique mais ne parvient pas à expliquer pourquoi il a choisi cette procédure ni comment il pourrait l'adapter à une situation nouvelle. Dans une démarche d'ingénierie de la métacognition, quelle intervention du formateur est la plus pertinente ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lui demander de répéter le geste davantage jusqu'à obtenir une automatisation complète."
+      },
+      {
+        "id": "B",
+        "text": "Lui fournir immédiatement la fiche procédure corrigée pour éviter toute erreur."
+      },
+      {
+        "id": "C",
+        "text": "L'amener, par un questionnement guidé, à verbaliser ses choix, à identifier les indicateurs qu'il a utilisés et à envisager des alternatives."
+      },
+      {
+        "id": "D",
+        "text": "Évaluer uniquement le résultat final, car la performance observable suffit à attester la compétence."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. La répétition favorise l'automatisation, mais elle ne développe pas à elle seule la conscience des stratégies utilisées ni la capacité de transfert.",
+      "B": "Incorrect. Fournir la procédure corrige l'erreur à court terme, mais maintient le stagiaire dans une posture d'exécution sans explicitation de son raisonnement.",
+      "C": "Correct. La métacognition porte sur la connaissance et la régulation de ses propres processus cognitifs ; verbaliser les choix, les indicateurs et les alternatives développe le contrôle métacognitif.",
+      "D": "Incorrect. Le résultat observable est nécessaire mais insuffisant : la compétence professionnelle inclut aussi la capacité à comprendre, justifier et adapter son action."
+    },
+    "explanation": "L'ingénierie de la métacognition vise à rendre l'apprenant conscient de ses stratégies (planification, contrôle, régulation). Le questionnement guidé aide à expliciter le « comment » et le « pourquoi » du geste, condition du transfert vers des situations nouvelles.",
+    "trap": "Confondre automatisation/procéduralisation et métacognition : savoir faire n'équivaut pas toujours à savoir expliquer et réguler son action.",
+    "source": "Thématique 1 — Ingénierie de la métacognition appliquée au geste professionnel (Flavell ; démarches de verbalisation/retour réflexif).",
+    "status": "validated"
+  },
+  {
+    "id": "Q02-ANDRA",
+    "themeIds": [
+      "theme-02"
+    ],
+    "difficulty": "expert",
+    "type": "multiple",
+    "question": "Un formateur anime un groupe d'adultes en reconversion. Selon les principes de l'andragogie (Knowles) et une posture adaptée au public adulte, quelles pratiques sont pertinentes ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relier les apprentissages aux expériences professionnelles antérieures des participants."
+      },
+      {
+        "id": "B",
+        "text": "Imposer un rythme unique sans tenir compte des objectifs personnels, car le programme est identique pour tous."
+      },
+      {
+        "id": "C",
+        "text": "Expliciter l'utilité immédiate des apprentissages pour les situations de travail visées."
+      },
+      {
+        "id": "D",
+        "text": "Favoriser l'autonomie et la co-construction des activités lorsque cela est possible."
+      },
+      {
+        "id": "E",
+        "text": "Considérer l'adulte comme un apprenant dépendant dont l'expérience constitue un obstacle à écarter."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. L'expérience de l'adulte est une ressource d'apprentissage ; l'ancrer dans le vécu favorise le sens et l'engagement.",
+      "B": "Incorrect. L'andragogie invite à tenir compte des besoins, objectifs et disponibilités des adultes ; un rythme totalement uniforme ignore l'hétérogénéité du groupe.",
+      "C": "Correct. L'adulte est davantage motivé lorsque l'apprentissage répond à un besoin concret et a une utilité immédiate/professionnelle.",
+      "D": "Correct. Le passage de la dépendance vers l'autonomie est un principe clé : l'adulte apprend mieux quand il est acteur.",
+      "E": "Incorrect. C'est l'inverse du principe andragogique : l'expérience est un levier, pas un obstacle à éliminer systématiquement."
+    },
+    "explanation": "Knowles met en avant le besoin de savoir, le rôle de l'expérience, la disposition à apprendre liée aux rôles sociaux, l'orientation vers la résolution de problèmes et la motivation (interne/externe). La posture du formateur devient facilitatrice plutôt que transmissive uniquement.",
+    "trap": "Appliquer mécaniquement un modèle pédagogique enfantin à un public adulte, ou au contraire croire que l'adulte n'a besoin d'aucun cadre structuré.",
+    "source": "Thématique 2 — Andragogie et posture du formateur face à un public d'adultes (Knowles, six principes).",
+    "status": "validated"
+  },
+  {
+    "id": "Q03-APC",
+    "themeIds": [
+      "theme-03"
+    ],
+    "difficulty": "expert",
+    "type": "affirmations",
+    "question": "Dans le cadre de l'Approche Pédagogique par Compétences (APC), on analyse les affirmations suivantes :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "Une compétence se manifeste par la mobilisation intégrée et pertinente de ressources (savoirs, savoir-faire, savoir-être) pour traiter une famille de situations."
+      },
+      {
+        "label": "II",
+        "text": "L'alignement constructif suppose une cohérence entre les objectifs/compétences visés, les activités d'apprentissage et les modalités d'évaluation."
+      },
+      {
+        "label": "III",
+        "text": "En APC, il suffit d'évaluer séparément chaque savoir pour garantir que l'apprenant sait mobiliser la compétence en situation."
+      },
+      {
+        "label": "IV",
+        "text": "Une situation professionnelle authentique est un support pertinent pour évaluer une compétence, à condition de critères et d'indicateurs explicites."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I et II seulement"
+      },
+      {
+        "id": "B",
+        "text": "I, II et IV seulement"
+      },
+      {
+        "id": "C",
+        "text": "II et III seulement"
+      },
+      {
+        "id": "D",
+        "text": "I, III et IV seulement"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. Cette option oublie l'affirmation IV, qui est correcte : la situation authentique est pertinente si l'évaluation est critériée.",
+      "B": "Correct. I, II et IV sont exactes. III est fausse car l'évaluation de savoirs isolés ne suffit pas à prouver la mobilisation intégrée en situation.",
+      "C": "Incorrect. III est fausse et I/IV sont omises alors qu'elles sont correctes.",
+      "D": "Incorrect. Elle inclut III, qui est erronée : la somme des savoirs évalués séparément ne garantit pas la compétence."
+    },
+    "explanation": "L'APC place la situation au cœur de l'apprentissage et de l'évaluation. La compétence n'est pas une simple addition de ressources ; elle se vérifie par la mobilisation intégrée en contexte. L'alignement constructif (Biggs) assure la cohérence objectifs-activités-évaluation.",
+    "trap": "Confondre maîtrise de ressources isolées et compétence. Un apprenant peut réussir des tests de connaissances sans réussir à traiter une situation complexe.",
+    "source": "Thématique 3 — Alignement pédagogique orienté compétences (APC, Biggs, De Ketele/Roegiers).",
+    "status": "validated"
+  },
+  {
+    "id": "Q04-CHARGE",
+    "themeIds": [
+      "theme-04"
+    ],
+    "difficulty": "expert",
+    "type": "single",
+    "question": "Lors d'une démonstration en atelier, le formateur parle en continu, montre un schéma dense, manipule l'outil et répond aux questions en même temps. Les stagiaires décrochent. Selon la théorie de la charge cognitive (Sweller), quelle analyse est la plus juste ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "La charge intrinsèque est seule responsable ; il faut supprimer la tâche."
+      },
+      {
+        "id": "B",
+        "text": "La charge extrinsèque est excessive : la présentation surcharge les canaux et nuit au traitement essentiel."
+      },
+      {
+        "id": "C",
+        "text": "La charge utile doit être réduite au maximum pour éviter tout effort d'apprentissage."
+      },
+      {
+        "id": "D",
+        "text": "La difficulté vient uniquement du manque de motivation des stagiaires."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. La charge intrinsèque dépend de la complexité de la tâche, mais ici la conception de la présentation (multicanale non maîtrisée) augmente surtout la charge extrinsèque.",
+      "B": "Correct. La charge extrinsèque est liée à la mauvaise conception pédagogique ; trop d'informations simultanées saturent la mémoire de travail.",
+      "C": "Incorrect. La charge utile (germane) doit être favorisée car elle contribue à la construction des schémas ; c'est la charge extrinsèque qu'il faut réduire.",
+      "D": "Incorrect. La motivation peut jouer, mais l'explication principale ici est cognitive : la surcharge de la mémoire de travail."
+    },
+    "explanation": "Sweller distingue charge intrinsèque (complexité du contenu), extrinsèque (présentation inutile) et utile (construction de schémas). En atelier, segmenter la démonstration, réduire le bruit informationnel et guider l'attention améliore l'apprentissage.",
+    "trap": "Croire qu'ajouter plus d'informations simultanément aide toujours à comprendre ; la mémoire de travail a une capacité limitée.",
+    "source": "Thématique 4 — Gestion de la charge cognitive (Sweller ; principes de Mayer).",
+    "status": "validated"
+  },
+  {
+    "id": "Q05-QUEST",
+    "themeIds": [
+      "theme-05"
+    ],
+    "difficulty": "expert",
+    "type": "single",
+    "question": "Après une erreur de câblage en atelier, le formateur veut conduire une analyse de pratique professionnelle sans culpabiliser le stagiaire. Quel enchaînement de questions est le plus approprié ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "« Qui est responsable ? Pourquoi n'as-tu pas suivi la consigne ? Promets-tu de ne plus recommencer ? »"
+      },
+      {
+        "id": "B",
+        "text": "« Que s'est-il passé ? Qu'as-tu cherché à faire ? Qu'est-ce qui t'a fait décider ainsi ? Quelles conséquences as-tu observées ? Que ferais-tu différemment ? »"
+      },
+      {
+        "id": "C",
+        "text": "« La réponse est dans la fiche. Lis-la et recommence sans discuter. »"
+      },
+      {
+        "id": "D",
+        "text": "« As-tu compris ? Oui ou non ? »"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. Ces questions accusent et ferment la réflexion ; elles provoquent défense ou soumission, pas une analyse de l'activité.",
+      "B": "Correct. Cet enchaînement part des faits, explore l'intention, le raisonnement, les effets puis la régulation ; il soutient une posture réflexive et non culpabilisante.",
+      "C": "Incorrect. C'est une injonction qui empêche l'analyse de la pratique et ne traite pas la cause de l'erreur.",
+      "D": "Incorrect. Question fermée qui ne permet ni de vérifier la compréhension réelle ni d'analyser le raisonnement."
+    },
+    "explanation": "Le questionnement d'analyse de pratique vise à faire expliciter l'activité réelle (faits, intentions, décisions, ressources, résultats) pour apprendre de l'expérience. Il privilégie des questions ouvertes, factuelles et progressives.",
+    "trap": "Confondre analyse de pratique et recherche de coupable ; l'objectif est l'apprentissage, pas la sanction morale.",
+    "source": "Thématique 5 — Techniques de questionnement pour l'analyse de pratique professionnelle.",
+    "status": "validated"
+  },
+  {
+    "id": "Q06-TRANSFERT",
+    "themeIds": [
+      "theme-06"
+    ],
+    "difficulty": "expert",
+    "type": "multiple",
+    "question": "Pour favoriser le transfert des apprentissages du centre de formation vers le poste de travail, quelles actions du formateur sont les plus efficaces ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proposer des situations d'apprentissage proches des conditions réelles de travail (contraintes, outils, délais)."
+      },
+      {
+        "id": "B",
+        "text": "Multiplier des exercices décontextualisés sans lien avec les situations professionnelles cibles."
+      },
+      {
+        "id": "C",
+        "text": "Faire identifier explicitement les conditions d'application des procédures et leurs limites."
+      },
+      {
+        "id": "D",
+        "text": "Prévoir des temps de retour d'expérience après mise en situation ou stage pour analyser les écarts."
+      },
+      {
+        "id": "E",
+        "text": "Éviter toute variation de contexte pour ne pas perturber les apprenants."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. La proximité avec le contexte réel facilite la mobilisation des acquis en situation de travail.",
+      "B": "Incorrect. Les exercices hors contexte peuvent entraîner une réussite locale mais un faible transfert.",
+      "C": "Correct. Expliciter les conditions « quand/pourquoi/comment » d'utilisation favorise la généralisation et l'adaptation.",
+      "D": "Correct. Le retour réflexif sur l'expérience permet d'ajuster les stratégies et de consolider le transfert.",
+      "E": "Incorrect. La variation contrôlée des contextes aide à distinguer l'essentiel du contingent et soutient le transfert."
+    },
+    "explanation": "Le transfert ne va pas de soi : il dépend de la proximité des situations, de l'explicitation des principes, de la métacognition et des occasions de réutilisation en contexte varié. Le formateur doit organiser ce pont entre centre et poste de travail.",
+    "trap": "Croire qu'un apprentissage réussi en salle/atelier se transfère automatiquement en entreprise.",
+    "source": "Thématique 6 — Transfert des apprentissages vers le poste de travail (Tardif, Develay).",
+    "status": "validated"
+  },
+  {
+    "id": "Q07-DIFFER",
+    "themeIds": [
+      "theme-07"
+    ],
+    "difficulty": "expert",
+    "type": "truefalse",
+    "question": "Affirmation : En différenciation pédagogique, donner exactement la même tâche, avec les mêmes supports et le même temps, à tous les apprenants garantit l'égalité de traitement.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vrai"
+      },
+      {
+        "id": "B",
+        "text": "Faux"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. L'égalité formelle (même traitement pour tous) ne garantit pas l'équité. Face à l'hétérogénéité, un traitement identique peut renforcer les inégalités d'apprentissage.",
+      "B": "Correct. La différenciation vise l'équité : adapter contenus, processus, productions ou environnement selon les besoins tout en maintenant des objectifs communs."
+    },
+    "explanation": "L'hétérogénéité des parcours impose d'ajuster les voies d'apprentissage (supports, étayage, temps, groupements) sans renoncer aux exigences. Différencier ne signifie pas abaisser le niveau, mais rendre l'objectif atteignable par des chemins adaptés.",
+    "trap": "Confondre égalité (même chose pour tous) et équité (donner à chacun les moyens d'atteindre l'objectif).",
+    "source": "Thématique 7 — Différenciation pédagogique face à l'hétérogénéité des parcours.",
+    "status": "validated"
+  },
+  {
+    "id": "Q08-LUDO",
+    "themeIds": [
+      "theme-08"
+    ],
+    "difficulty": "expert",
+    "type": "single",
+    "question": "Un formateur utilise un jeu de rôle pour travailler la gestion d'un conflit client en atelier. Les stagiaires participent avec enthousiasme, mais aucun débriefing n'est organisé. Quel est le principal risque pédagogique ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aucun risque : le plaisir du jeu suffit à garantir l'apprentissage."
+      },
+      {
+        "id": "B",
+        "text": "Le risque principal est de dépasser le temps prévu, sans impact sur les apprentissages."
+      },
+      {
+        "id": "C",
+        "text": "L'activité reste au niveau du vécu ludique sans institutionnalisation des apprentissages ni transfert vers la compétence visée."
+      },
+      {
+        "id": "D",
+        "text": "Le jeu de rôle est inadapté par nature à la formation professionnelle."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. L'engagement est favorable, mais sans analyse réflexive le vécu ne se transforme pas automatiquement en apprentissage.",
+      "B": "Incorrect. La gestion du temps est secondaire ici ; le vrai risque est l'absence de mise en sens pédagogique.",
+      "C": "Correct. En ludopédagogie, le débriefing permet d'expliciter ce qui a été appris, de relier l'expérience aux objectifs et d'organiser le transfert.",
+      "D": "Incorrect. Le jeu de rôle est pertinent en formation professionnelle, notamment pour les compétences comportementales, s'il est scénarisé et exploité."
+    },
+    "explanation": "La ludopédagogie n'est pas une simple animation : elle nécessite un objectif, des règles, une mise en situation et un débriefing. Le débriefing transforme l'expérience en savoirs et repères d'action mobilisables.",
+    "trap": "Confondre activité ludique et dispositif d'apprentissage ; le jeu sans débriefing peut produire du plaisir mais peu d'acquis identifiés.",
+    "source": "Thématique 8 — Ludopédagogie appliquée aux compétences comportementales et techniques.",
+    "status": "validated"
+  },
+  {
+    "id": "Q09-INCLUSION",
+    "themeIds": [
+      "theme-09"
+    ],
+    "difficulty": "expert",
+    "type": "affirmations",
+    "question": "Dans un centre de formation professionnelle, on examine les mesures suivantes face à des apprenants en situation de handicap ou à besoins spécifiques :",
+    "affirmations": [
+      {
+        "label": "I",
+        "text": "L'accessibilité pédagogique consiste à adapter supports, consignes, évaluations et environnement pour permettre l'atteinte des mêmes compétences."
+      },
+      {
+        "label": "II",
+        "text": "L'inclusion implique d'agir uniquement sur l'apprenant, sans modifier l'environnement ni les pratiques de formation."
+      },
+      {
+        "label": "III",
+        "text": "Un aménagement raisonnable peut modifier la manière de faire sans nécessairement réduire l'exigence de la compétence cible."
+      },
+      {
+        "label": "IV",
+        "text": "La stigmatisation et les décisions fondées sur des représentations plutôt que sur les besoins réels constituent des obstacles à l'inclusion."
+      }
+    ],
+    "options": [
+      {
+        "id": "A",
+        "text": "I, III et IV seulement"
+      },
+      {
+        "id": "B",
+        "text": "I et II seulement"
+      },
+      {
+        "id": "C",
+        "text": "II, III et IV seulement"
+      },
+      {
+        "id": "D",
+        "text": "Toutes les affirmations sont correctes"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. I, III et IV sont exactes. II est fausse car l'inclusion suppose aussi d'adapter l'environnement et les pratiques, pas seulement l'apprenant.",
+      "B": "Incorrect. II est fausse et omet III et IV qui sont pertinentes.",
+      "C": "Incorrect. Elle inclut II, qui contredit la logique inclusive.",
+      "D": "Incorrect. L'affirmation II est erronée."
+    },
+    "explanation": "L'inclusion en formation professionnelle repose sur l'accessibilité (physique, pédagogique, numérique) et sur des aménagements raisonnables. Il s'agit de réduire les barrières de situation tout en visant la compétence attendue.",
+    "trap": "Réduire l'inclusion à une bienveillance déclarative sans adaptation concrète, ou confondre aménagement et baisse des exigences de compétence.",
+    "source": "Thématique 9 — Inclusion et accessibilité en centre de formation professionnelle.",
+    "status": "validated"
+  },
+  {
+    "id": "Q10-REFLEXIVE",
+    "themeIds": [
+      "theme-10"
+    ],
+    "difficulty": "expert",
+    "type": "single",
+    "question": "Après une séance d'atelier jugée difficile, un formateur note ce qui s'est passé, identifie les écarts entre ce qu'il avait prévu et ce qui s'est réellement produit, puis ajuste sa séance suivante. Quelle démarche illustre-t-il principalement ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Une posture réflexive sur la pratique."
+      },
+      {
+        "id": "B",
+        "text": "Une simple application fidèle du programme, sans analyse."
+      },
+      {
+        "id": "C",
+        "text": "Une évaluation sommative des stagiaires."
+      },
+      {
+        "id": "D",
+        "text": "Un transfert des apprentissages vers le poste de travail."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "optionExplanations": {
+      "A": "Correct. La posture réflexive consiste à analyser sa propre action (avant, pendant, après) pour comprendre, réguler et améliorer sa pratique.",
+      "B": "Incorrect. L'application fidèle sans analyse ne relève pas de la réflexivité ; ici le formateur examine et ajuste.",
+      "C": "Incorrect. L'évaluation sommative porte sur les acquis des apprenants en fin de parcours/séquence, pas sur l'analyse de la pratique du formateur.",
+      "D": "Incorrect. Le transfert concerne l'utilisation des acquis par les apprenants en situation de travail."
+    },
+    "explanation": "La pratique réflexive (Schön) permet au formateur de développer son professionnalisme : retour sur l'action, analyse des décisions, prise de recul et amélioration continue. Elle peut s'appuyer sur un journal, un entretien d'analyse de pratique ou une grille.",
+    "trap": "Confondre réflexion spontanée et pratique réflexive structurée ; la réflexivité professionnelle s'appuie sur des traces, des critères et une intention d'ajustement.",
+    "source": "Thématique 10 — Posture réflexive du formateur (Schön, Dewey).",
+    "status": "validated"
+  },
+  {
+    "id": "Q11-SCENAR",
+    "themeIds": [
+      "theme-11"
+    ],
+    "difficulty": "expert",
+    "type": "multiple",
+    "question": "Un formateur conçoit une séance articulant théorie et pratique en atelier. Quelles caractéristiques témoignent d'une scénarisation pédagogique cohérente ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Les objectifs d'apprentissage sont formulés clairement et alignés avec les activités et l'évaluation."
+      },
+      {
+        "id": "B",
+        "text": "La théorie est exposée longuement en début de séance sans lien avec la tâche pratique."
+      },
+      {
+        "id": "C",
+        "text": "L'alternance théorie/pratique est justifiée par la progression vers la compétence visée."
+      },
+      {
+        "id": "D",
+        "text": "Des temps de mise en activité, de feedback et de synthèse sont planifiés."
+      },
+      {
+        "id": "E",
+        "text": "L'évaluation porte sur un contenu différent de celui travaillé pendant la séance."
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C",
+      "D"
+    ],
+    "optionExplanations": {
+      "A": "Correct. La cohérence objectifs-activités-évaluation est un principe de base de la scénarisation.",
+      "B": "Incorrect. La théorie doit être articulée au besoin de l'action et à la tâche, pas isolée sans lien.",
+      "C": "Correct. L'alternance doit servir la construction de la compétence, pas être un simple découpage formel.",
+      "D": "Correct. L'activité, le retour d'information et la synthèse structurent l'apprentissage.",
+      "E": "Incorrect. Évaluer autre chose que ce qui a été travaillé rompt l'alignement pédagogique."
+    },
+    "explanation": "Scénariser une séance, c'est organiser un déroulé intentionnel : contexte, objectif, apports, mise en pratique, régulation, évaluation et trace. L'articulation théorie-pratique doit répondre à un besoin d'action et favoriser la compréhension du geste.",
+    "trap": "Confondre plan de cours (suite de contenus) et scénario pédagogique (progression d'activités orientées vers une compétence).",
+    "source": "Thématique 11 — Scénarisation pédagogique articulant théorie et pratique.",
+    "status": "validated"
+  },
+  {
+    "id": "Q12-ETHIQUE",
+    "themeIds": [
+      "theme-12"
+    ],
+    "difficulty": "expert",
+    "type": "single",
+    "question": "En formation continue, des stagiaires salariés décrivent une pratique d'entreprise contraire aux règles de sécurité. Le formateur est sollicité pour donner son avis. Quelle posture est la plus conforme à la neutralité et à l'éthique professionnelle du formateur ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prendre parti publiquement contre l'entreprise en dénonçant ses pratiques devant le groupe."
+      },
+      {
+        "id": "B",
+        "text": "Ignorer le sujet pour rester neutre, même si la sécurité est en jeu."
+      },
+      {
+        "id": "C",
+        "text": "Rappeler les règles, normes et valeurs professionnelles de référence, analyser les faits avec le groupe et distinguer les opinions des obligations de sécurité."
+      },
+      {
+        "id": "D",
+        "text": "Valider la pratique de l'entreprise pour préserver la relation avec le milieu professionnel."
+      }
+    ],
+    "correctAnswers": [
+      "C"
+    ],
+    "optionExplanations": {
+      "A": "Incorrect. La dénonciation partisane confond posture éthique et prise de position militante ; elle peut compromettre la relation pédagogique et institutionnelle.",
+      "B": "Incorrect. La neutralité n'est pas l'indifférence : face à un risque ou à une règle de sécurité, le formateur a une responsabilité professionnelle.",
+      "C": "Correct. La posture éthique combine neutralité de jugement sur les personnes, référence aux normes/valeurs, analyse factuelle et responsabilité pédagogique.",
+      "D": "Incorrect. Valider une pratique non conforme par opportunisme contredit l'éthique professionnelle et la mission de formation."
+    },
+    "explanation": "La neutralité du formateur n'implique pas la neutralisation des valeurs. Elle consiste à traiter les situations avec distanciation, en s'appuyant sur les cadres de référence (lois, règles, sécurité, déontologie) et en favorisant la délibération éthique plutôt que l'endoctrinement ou l'indifférence.",
+    "trap": "Confondre neutralité et abstention : ne rien dire face à une non-conformité peut être une faute pédagogique et éthique.",
+    "source": "Thématique 12 — Neutralité et posture éthique du formateur (Weber, Ricœur, délibération éthique).",
+    "status": "validated"
+  }
+]
