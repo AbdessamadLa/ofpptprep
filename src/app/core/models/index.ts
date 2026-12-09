@@ -4,19 +4,19 @@
   title: string;
 }
 
-export type Difficulty = 'easy' | 'medium' | 'hard';
-export type QuestionType = 'knowledge' | 'understanding' | 'application' | 'analysis' | 'tricky';
+export type Difficulty = 'expert' | 'hard' | 'medium' | 'easy';
+export type QuestionType = 'single' | 'multiple' | 'truefalse' | 'association' | 'affirmations';
 export type QuestionStatus = 'draft' | 'validated' | 'rejected';
-export type AnswerOption = 'A' | 'B' | 'C' | 'D' | 'E';
+export type AnswerOptionId = 'A' | 'B' | 'C' | 'D' | 'E' | 'F';
 
-export const ANSWER_OPTIONS: AnswerOption[] = ['A', 'B', 'C', 'D', 'E'];
+export interface QuestionOption {
+  id: AnswerOptionId;
+  text: string;
+}
 
-export interface QuestionOptions {
-  A: string;
-  B: string;
-  C: string;
-  D: string;
-  E: string;
+export interface Affirmation {
+  label: string; // I, II, III, IV...
+  text: string;
 }
 
 export interface Question {
@@ -25,122 +25,79 @@ export interface Question {
   difficulty: Difficulty;
   type: QuestionType;
   question: string;
-  options: QuestionOptions;
-  correctAnswer: AnswerOption;
-  explanation: string;
+  affirmations?: Affirmation[];
+  options: QuestionOption[];
+  correctAnswers: AnswerOptionId[]; // one or more
+  optionExplanations?: Record<string, string>; // explain each proposition
+  explanation: string; // global explanation
+  trap?: string; // piège / nuance
   source: string;
   status: QuestionStatus;
 }
 
-/** A question prepared for an exam/practice session with shuffled option order. */
-export interface PreparedQuestion {
-  id: string;
-  themeIds: string[];
-  difficulty: Difficulty;
-  type: QuestionType;
-  question: string;
-  /** Option keys in displayed order (e.g. ['C','A','E','B','D']). */
-  optionOrder: AnswerOption[];
-  options: QuestionOptions;
-  correctAnswer: AnswerOption;
-  explanation: string;
-  source: string;
+export interface PreparedQuestion extends Question {
+  optionOrder: AnswerOptionId[]; // display order
 }
 
-export interface ExamConfig {
-  durationMinutes: number;
-  questionCount: number;
-}
-
-export type ExamQuestionState = 'unanswered' | 'answered' | 'review' | 'answered-review';
-
-export interface ExamAnswer {
+export interface QuizAnswer {
   questionId: string;
-  selected: AnswerOption | null;
-  markedForReview: boolean;
-}
-
-export interface ExamAttempt {
-  id: string;
-  createdAt: string; // ISO
-  startedAt: string; // ISO
-  deadlineAt: string; // ISO
-  submittedAt: string | null;
-  durationMinutes: number;
-  questions: PreparedQuestion[];
-  answers: Record<string, ExamAnswer>; // keyed by questionId
-  status: 'in-progress' | 'submitted' | 'expired';
-  result: ExamResult | null;
+  selected: AnswerOptionId[]; // supports multiple
 }
 
 export interface QuestionResult {
   questionId: string;
-  themeIds: string[];
-  difficulty: Difficulty;
   question: string;
-  options: QuestionOptions;
-  optionOrder: AnswerOption[];
-  selected: AnswerOption | null;
-  correctAnswer: AnswerOption;
+  affirmations?: Affirmation[];
+  options: QuestionOption[];
+  optionOrder: AnswerOptionId[];
+  selected: AnswerOptionId[];
+  correctAnswers: AnswerOptionId[];
   isCorrect: boolean;
-  isUnanswered: boolean;
-  score: number; // +1, -1, 0
+  optionExplanations?: Record<string, string>;
   explanation: string;
+  trap?: string;
   source: string;
+  themeIds: string[];
+  type: QuestionType;
 }
 
-export interface ThemePerformance {
+export interface ThemeGap {
   themeId: string;
   themeTitle: string;
   total: number;
   correct: number;
-  incorrect: number;
-  unanswered: number;
-  score: number;
+  percent: number;
 }
 
-export interface ExamResult {
-  finalScore: number;
-  maxScore: number;
+export interface QuizResult {
+  scoreOn12: number;
+  scoreOn20: number;
+  percentage: number;
+  total: number;
   correctCount: number;
   incorrectCount: number;
   unansweredCount: number;
-  correctPercentage: number;
-  timeUsedSeconds: number;
-  totalSeconds: number;
-  byTheme: ThemePerformance[];
+  byTheme: ThemeGap[];
+  gaps: string[]; // notions to revise (based on missed themes/questions)
   questions: QuestionResult[];
 }
 
-export interface PracticeConfig {
-  themeId: string | 'all';
-  difficulty: Difficulty | 'all';
-  type: QuestionType | 'all';
-  count: number;
-}
-
-export interface PracticeAnswer {
-  questionId: string;
-  selected: AnswerOption | null;
-  revealed: boolean;
-}
-
-export interface PracticeSession {
+export interface QuizAttempt {
   id: string;
   createdAt: string;
-  config: PracticeConfig;
+  submittedAt: string | null;
   questions: PreparedQuestion[];
-  answers: Record<string, PracticeAnswer>;
-  currentIndex: number;
-  completed: boolean;
+  answers: Record<string, QuizAnswer>;
+  status: 'in-progress' | 'submitted';
+  result: QuizResult | null;
 }
 
 export interface AppSettings {
-  examDurationMinutes: number;
   darkMode: boolean;
+  lastWeakThemeIds: string[]; // for adaptation
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
-  examDurationMinutes: 120,
-  darkMode: false
+  darkMode: false,
+  lastWeakThemeIds: []
 };

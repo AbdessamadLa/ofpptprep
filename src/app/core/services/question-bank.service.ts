@@ -1,15 +1,9 @@
 ﻿import { Injectable, signal, computed } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { firstValueFrom } from 'rxjs';
-import { Question, Theme, Difficulty, QuestionType } from '../models';
+import { Question, Theme } from '../models';
 import { isQuestionUsable, validateQuestionBank, ValidationReport } from './question-utils';
 import { normalizeQuestion, normalizeTheme, extractQuestionsPayload } from './question-normalize';
-
-export interface QuestionFilter {
-  themeId?: string | 'all';
-  difficulty?: Difficulty | 'all';
-  type?: QuestionType | 'all';
-}
 
 @Injectable({ providedIn: 'root' })
 export class QuestionBankService {
@@ -31,7 +25,6 @@ export class QuestionBankService {
     const themeIds = new Set(this.themesSignal().map((t) => t.id));
     return this.questionsSignal().filter((q) => isQuestionUsable(q, themeIds));
   });
-
   readonly validatedCount = computed(() => this.validatedQuestions().length);
 
   constructor(private http: HttpClient) {}
@@ -41,37 +34,25 @@ export class QuestionBankService {
     this.loadingSignal.set(true);
     this.errorSignal.set(null);
     try {
-      const [rawThemes, rawQuestionsPayload] = await Promise.all([
-        this.fetchJson('data/themes.json'),
-        this.fetchQuestionsPayload()
-      ]);
-
-      const themes = this.normalizeThemes(rawThemes);
+      const rawThemes = await firstValueFrom(this.http.get<unknown>('data/themes.json')).catch(() => []);
+      const themes = Array.isArray(rawThemes)
+        ? rawThemes.map((t, i) => normalizeTheme(t, i)).filter((t): t is Theme => t !== null).sort((a, b) => a.number - b.number)
+        : [];
       this.themesSignal.set(themes);
 
-      const rawQuestions = extractQuestionsPayload(rawQuestionsPayload);
-      const questions = rawQuestions
-        .map((q) => normalizeQuestion(q))
-        .filter((q): q is Question => q !== null);
+      let rawPayload: unknown = [];
+      try { rawPayload = await firstValueFrom(this.http.get<unknown>('data/questions.json')); }
+      catch { rawPayload = await firstValueFrom(this.http.get<unknown>('data/question-bank.json')).catch(() => []); }
 
-      // Validate the normalized questions (internal schema) for a clean report.
-      const report = validateQuestionBank(questions as unknown[], themes);
-      this.reportSignal.set(report);
-
+      const rawQuestions = extractQuestionsPayload(rawPayload);
+      const questions = rawQuestions.map((q) => normalizeQuestion(q)).filter((q): q is Question => q !== null);
       this.questionsSignal.set(questions);
+      this.reportSignal.set(validateQuestionBank(questions as unknown[], themes));
       this.loadedSignal.set(true);
-
-      if (report.issues.length > 0) {
-        console.warn('[Banque de questions] Problèmes de validation détectés:', report.issues.slice(0, 20));
-      }
-      const validated = questions.filter((q) => q.status === 'validated').length;
-      console.info(`[Banque de questions] ${questions.length} question(s) chargée(s), ${validated} validée(s).`);
+      console.info(`[Banque] ${questions.length} chargée(s), ${questions.filter(q => q.status === 'validated').length} validée(s).`);
     } catch (err) {
-      console.error('Erreur lors du chargement de la banque de questions', err);
-      this.errorSignal.set(
-        "Impossible de charger la banque de questions. Vérifiez que les fichiers data/themes.json et data/questions.json sont présents."
-      );
-      this.themesSignal.set(this.themesSignal().length ? this.themesSignal() : []);
+      console.error('Erreur chargement banque', err);
+      this.errorSignal.set('Impossible de charger la banque de questions.');
       this.questionsSignal.set([]);
       this.loadedSignal.set(true);
     } finally {
@@ -79,61 +60,6 @@ export class QuestionBankService {
     }
   }
 
-  private async fetchJson(path: string): Promise<unknown> {
-    return firstValueFrom(this.http.get<unknown>(path));
-  }
-
-  private async fetchQuestionsPayload(): Promise<unknown> {
-    // Prefer the spec filename, then fall back to the real bank filename.
-    try {
-      return await this.fetchJson('data/questions.json');
-    } catch {
-      return await this.fetchJson('data/question-bank.json');
-    }
-  }
-
-  private normalizeThemes(raw: unknown): Theme[] {
-    if (!Array.isArray(raw)) return [];
-    return raw
-      .map((t, i) => normalizeTheme(t, i))
-      .filter((t): t is Theme => t !== null)
-      .sort((a, b) => a.number - b.number);
-  }
-
-  /** Force reload (useful after replacing JSON files during development). */
-  async reload(): Promise<void> {
-    this.loadedSignal.set(false);
-    await this.load();
-  }
-
-  getThemeById(id: string): Theme | undefined {
-    return this.themesSignal().find((t) => t.id === id);
-  }
-
-  getThemeTitle(id: string): string {
-    return this.getThemeById(id)?.title ?? id;
-  }
-
-  filterQuestions(filter: QuestionFilter): Question[] {
-    const themeId = filter.themeId ?? 'all';
-    const difficulty = filter.difficulty ?? 'all';
-    const type = filter.type ?? 'all';
-    return this.validatedQuestions().filter((q) => {
-      if (themeId !== 'all' && !q.themeIds.includes(themeId)) return false;
-      if (difficulty !== 'all' && q.difficulty !== difficulty) return false;
-      if (type !== 'all' && q.type !== type) return false;
-      return true;
-    });
-  }
-
-  countByTheme(): Record<string, number> {
-    const counts: Record<string, number> = {};
-    for (const t of this.themesSignal()) counts[t.id] = 0;
-    for (const q of this.validatedQuestions()) {
-      for (const tid of q.themeIds) {
-        if (counts[tid] !== undefined) counts[tid]++;
-      }
-    }
-    return counts;
-  }
+  getThemeTitle(id: string): string { return this.themesSignal().find((t) => t.id === id)?.title ?? id; }
+  getThemeById(id: string): Theme | undefined { return this.themesSignal().find((t) => t.id === id); }
 }
