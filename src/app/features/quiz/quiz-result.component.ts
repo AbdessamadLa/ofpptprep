@@ -70,7 +70,7 @@ import { QuizAttempt, QuestionResult, AnswerOptionId } from '../../core/models';
         </div>
 
         <div class="review-header">
-          <h2 class="section-title">Correction détaillée (12 questions)</h2>
+          <h2 class="section-title">Correction détaillée ({{ r.total }} questions)</h2>
           <p class="section-subtitle">Chaque proposition est expliquée, y compris les propositions correctes. Les pièges sont signalés.</p>
         </div>
 

@@ -18,8 +18,8 @@ import { AnswerOptionId, PreparedQuestion } from '../../core/models';
       <a routerLink="/" class="btn btn-primary">Retour à l'accueil</a>
     } @else {
       <div class="page-header">
-        <p class="page-kicker">Questionnaire expert · 12 questions</p>
-        <h1 class="page-title">Répondez aux 12 questions</h1>
+        <p class="page-kicker">Questionnaire expert · {{ quiz.attempt()!.questions.length }} questions</p>
+        <h1 class="page-title">Répondez aux {{ quiz.attempt()!.questions.length }} questions</h1>
         <p class="page-subtitle">Sélectionnez vos réponses. Aucune correction n'est affichée avant la validation finale.</p>
       </div>
 

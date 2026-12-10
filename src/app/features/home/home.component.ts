@@ -15,8 +15,8 @@ import { QuizAttempt } from '../../core/models';
       <p class="page-kicker">OFPPT · Concours de promotion interne (formateurs)</p>
       <h1 class="page-title">Questionnaire expert — Sciences de l'éducation</h1>
       <p class="page-subtitle">
-        12 questions de niveau expert couvrant les 12 thèmes pédagogiques officiels. Questionnaire interactif :
-        choisissez vos réponses, validez à la fin, puis consultez une correction détaillée.
+        12 questions de niveau expert. Questionnaire interactif : choisissez vos réponses, validez à la fin,
+        puis consultez une correction détaillée.
       </p>
     </div>
 
@@ -24,14 +24,33 @@ import { QuizAttempt } from '../../core/models';
       <div class="card-body hero-body">
         <div>
           <p class="mode-label">Mode questionnaire</p>
-          <h2 class="mode-title">Nouveau questionnaire (12 questions)</h2>
+          <h2 class="mode-title">Nouveau questionnaire</h2>
           <ul class="rules">
             <li>12 questions par questionnaire, difficulté élevée (niveau expert).</li>
+            <li>Choisissez une thématique précise ou toutes les thématiques.</li>
             <li>Questions à choix unique ou multiple, affirmations combinées (I, II, III, IV), vrai/faux, associations.</li>
             <li>Aucune réponse révélée avant la validation finale.</li>
             <li>Après validation : correction détaillée, explication de chaque proposition, pièges, note /12, /20 et %.</li>
             <li>Les lacunes détectées sont prises en compte pour adapter les prochains questionnaires.</li>
           </ul>
+
+          <div class="theme-select">
+            <label class="field-label" for="theme">Thématique</label>
+            <select id="theme" class="field-select" [value]="selectedThemeId()" (change)="onThemeChange($event)">
+              <option value="">Toutes les thématiques (mix)</option>
+              @for (t of bank.themes(); track t.id) {
+                <option [value]="t.id" [selected]="selectedThemeId() === t.id">{{ t.number }}. {{ t.title }} ({{ countForTheme(t.id) }})</option>
+              }
+            </select>
+            <p class="muted" style="margin-top:8px; font-size:13px;">
+              @if (selectedThemeId()) {
+                Questions disponibles pour cette thématique : {{ countForTheme(selectedThemeId()) }}.
+              } @else {
+                Questions validées disponibles : {{ bank.validatedCount() }} (toutes thématiques).
+              }
+            </p>
+          </div>
+
           @if (startError()) { <div class="alert alert-danger" style="margin-bottom:16px;">{{ startError() }}</div> }
           @if (quiz.isActive()) {
             <div class="alert alert-warning" style="margin-bottom:16px; display:flex; justify-content:space-between; gap:12px; align-items:flex-start; flex-wrap:wrap;">
@@ -42,12 +61,9 @@ import { QuizAttempt } from '../../core/models';
               </div>
             </div>
           }
-          <button type="button" class="btn btn-primary btn-lg" (click)="start()" [disabled]="bank.loaded() && bank.validatedCount() < 12">
+          <button type="button" class="btn btn-primary btn-lg" (click)="start()" [disabled]="!canStart()">
             Démarrer le questionnaire
           </button>
-          @if (bank.loaded()) {
-            <p class="muted" style="margin-top:12px; font-size:13px;">Questions validées disponibles : {{ bank.validatedCount() }} / 12 minimum.</p>
-          }
         </div>
       </div>
     </div>
@@ -98,6 +114,10 @@ import { QuizAttempt } from '../../core/models';
     .mode-title { font-size:24px; margin-bottom:14px; }
     .rules { margin:0 0 20px; padding-left:18px; color:var(--text-soft); line-height:1.8; }
     .rules li + li { margin-top:6px; }
+    .theme-select { margin: 0 0 20px; max-width: 720px; }
+    .field-label { display:block; font-size:13px; font-weight:700; color:var(--text); margin-bottom:8px; }
+    .field-select { width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--border-strong); background:var(--bg-elevated); color:var(--text); font:inherit; font-size:14px; }
+    .field-select:focus { outline:2px solid var(--accent-soft); border-color:var(--accent); }
     .history-section { margin-top: 28px; }
     .history-header { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; margin-bottom:16px; flex-wrap:wrap; }
     .history-table-wrap { overflow-x:auto; }
@@ -110,12 +130,29 @@ import { QuizAttempt } from '../../core/models';
 export class HomeComponent {
   startError = signal<string | null>(null);
   history = signal<QuizAttempt[]>([]);
+  selectedThemeId = signal<string>('');
 
   constructor(public bank: QuestionBankService, public quiz: QuizService, private storage: StorageService, private router: Router) {
     this.refresh();
   }
 
   refresh(): void { this.history.set(this.storage.loadQuizHistory()); }
+
+  onThemeChange(event: Event): void {
+    const value = (event.target as HTMLSelectElement).value;
+    this.selectedThemeId.set(value);
+    this.startError.set(null);
+  }
+
+  countForTheme(themeId: string): number {
+    return this.bank.validatedQuestions().filter((q) => q.themeIds.includes(themeId)).length;
+  }
+
+  canStart(): boolean {
+    if (!this.bank.loaded()) return true;
+    if (this.selectedThemeId()) return this.countForTheme(this.selectedThemeId()) > 0;
+    return this.bank.validatedCount() >= 12;
+  }
 
   start(): void {
     this.startError.set(null);
@@ -124,7 +161,7 @@ export class HomeComponent {
       if (!ok) return;
       this.quiz.abandon();
     }
-    const res = this.quiz.startNewQuiz();
+    const res = this.quiz.startNewQuiz(this.selectedThemeId() || undefined);
     if (res.error) { this.startError.set(res.error); return; }
     this.router.navigate(['/questionnaire']);
   }

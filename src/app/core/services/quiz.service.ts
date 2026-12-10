@@ -17,11 +17,20 @@ export class QuizService {
     if (saved) this.attemptSignal.set(saved);
   }
 
-  startNewQuiz(): { error?: string } {
-    const eligible = this.bank.validatedQuestions();
+  startNewQuiz(themeId?: string): { error?: string } {
+    const allEligible = this.bank.validatedQuestions();
     const themes = this.bank.themes();
-    if (eligible.length < 12) {
-      return { error: `La banque contient ${eligible.length} question(s) validée(s). Il faut au moins 12 questions pour générer un questionnaire.` };
+    const selectedTheme = themeId ? themes.find((t) => t.id === themeId) : undefined;
+    const eligible = selectedTheme ? allEligible.filter((q) => q.themeIds.includes(selectedTheme.id)) : allEligible;
+    const count = Math.min(12, eligible.length);
+
+    if (count < 1) {
+      return { error: selectedTheme
+        ? `Aucune question validée disponible pour le thème « ${selectedTheme.title} ».`
+        : `La banque contient ${eligible.length} question(s) validée(s). Il faut au moins 1 question pour générer un questionnaire.` };
+    }
+    if (!selectedTheme && eligible.length < 12) {
+      return { error: `La banque contient ${eligible.length} question(s) validée(s). Il faut au moins 12 questions pour générer un questionnaire complet.` };
     }
 
     const settings = this.storage.loadSettings();
@@ -32,9 +41,11 @@ export class QuizService {
 
     // Prefer questions not recently used; prefer weak themes slightly.
     const fresh = eligible.filter((q) => !recentIds.has(q.id));
-    const pool = fresh.length >= 12 ? fresh : eligible;
+    const pool = fresh.length >= count ? fresh : eligible;
 
-    const picked = this.pickBalanced(pool, themes, weak, 12);
+    const picked = selectedTheme
+      ? shuffle(pool).slice(0, count)
+      : this.pickBalanced(pool, themes, weak, count);
     const prepared: PreparedQuestion[] = shuffle(picked).map((q) => prepareQuestion(q));
 
     const attempt: QuizAttempt = {
